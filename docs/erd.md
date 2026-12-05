@@ -159,4 +159,4 @@ erDiagram
 | C1 Reconnect | `messages.id` berurutan; client kirim ID terakhir, server balas semua pesan setelahnya |
 | C2 Job retry | `idempotency_key`, `status`, `attempts`, `next_attempt_at`, `last_error` |
 | C3 SLA engine | `sla_policies`, `tickets.first_response_due_at`, `first_responded_at` |
-| C4 Webhook aman | `webhook_events.event_id` unik dan `signature_valid` |
+| C4 Webhook aman | `webhook_events.event_id` unik dan `signature_valid` | 
