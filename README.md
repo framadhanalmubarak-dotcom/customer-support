@@ -25,12 +25,12 @@ Dilengkapi SLA, automation, dan webhook simulasi yang aman.
 
 ## Tantangan advanced
 
-| Kode | Tantangan | Status |
-| --- | --- | --- |
-| C1 | Reconnect: ambil pesan yang terlewat tanpa duplikat | Menyusul |
-| C2 | Job retry yang aman dan tidak menimbulkan efek ganda | Menyusul |
-| C3 | SLA engine (jam kerja Senin-Jumat 09.00-17.00 WIB) | Menyusul |
-| C4 | Webhook dengan verifikasi signature dan anti event ganda | Menyusul |
+| Kode | Tantangan                                                | Status   |
+| ---- | -------------------------------------------------------- | -------- |
+| C1   | Reconnect: ambil pesan yang terlewat tanpa duplikat      | Menyusul |
+| C2   | Job retry yang aman dan tidak menimbulkan efek ganda     | Menyusul |
+| C3   | SLA engine (jam kerja Senin-Jumat 09.00-17.00 WIB)       | Menyusul |
+| C4   | Webhook dengan verifikasi signature dan anti event ganda | Menyusul |
 
 ## Stack
 
@@ -82,11 +82,11 @@ dan edge case penting.
 
 ## Akun demo
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Admin | menyusul | menyusul |
+| Role       | Email    | Password |
+| ---------- | -------- | -------- |
+| Admin      | menyusul | menyusul |
 | Supervisor | menyusul | menyusul |
-| Agent | menyusul | menyusul |
+| Agent      | menyusul | menyusul |
 
 Akun ini hanya untuk demo, bukan akun asli.
 

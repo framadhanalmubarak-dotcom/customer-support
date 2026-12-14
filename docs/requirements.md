@@ -8,25 +8,25 @@ dengan SLA, automation, dan webhook simulasi yang aman.
 
 ## Peran
 
-| Role | Hak utama |
-| --- | --- |
-| Admin | Kelola user, aturan automation, kebijakan SLA |
+| Role       | Hak utama                                                          |
+| ---------- | ------------------------------------------------------------------ |
+| Admin      | Kelola user, aturan automation, kebijakan SLA                      |
 | Supervisor | Pantau semua tiket, tiket telat, beban agent; pindahkan assignment |
-| Agent | Lihat dan balas hanya tiket miliknya |
-| Pelanggan | Chat lewat widget tanpa login |
+| Agent      | Lihat dan balas hanya tiket miliknya                               |
+| Pelanggan  | Chat lewat widget tanpa login                                      |
 
 ## Fitur wajib
 
-| Modul | Kebutuhan |
-| --- | --- |
-| Login & akses | Role Admin, Supervisor, Agent; izin dicek di backend |
-| Pelanggan | Simpan kontak, perusahaan, riwayat tiket |
-| Ticketing | Kategori, prioritas, status, assignment, internal notes |
-| Shared inbox | Pesan pelanggan dan balasan agent dalam satu percakapan |
-| Widget chat | Widget sederhana untuk mengirim chat dari website demo |
-| Realtime | Pesan masuk tampil lewat WebSocket atau SSE |
-| Automation | Auto-assignment dan pengingat via background job |
-| SLA & laporan | Deadline respons, tiket telat, backlog, metrik agent |
+| Modul         | Kebutuhan                                               |
+| ------------- | ------------------------------------------------------- |
+| Login & akses | Role Admin, Supervisor, Agent; izin dicek di backend    |
+| Pelanggan     | Simpan kontak, perusahaan, riwayat tiket                |
+| Ticketing     | Kategori, prioritas, status, assignment, internal notes |
+| Shared inbox  | Pesan pelanggan dan balasan agent dalam satu percakapan |
+| Widget chat   | Widget sederhana untuk mengirim chat dari website demo  |
+| Realtime      | Pesan masuk tampil lewat WebSocket atau SSE             |
+| Automation    | Auto-assignment dan pengingat via background job        |
+| SLA & laporan | Deadline respons, tiket telat, backlog, metrik agent    |
 
 ## Alur demo wajib
 
@@ -44,11 +44,11 @@ dengan SLA, automation, dan webhook simulasi yang aman.
 
 ## Tantangan advanced
 
-| Kode | Kebutuhan |
-| --- | --- |
-| C1 Reconnect | Agent offline lalu online lagi: ambil pesan yang terlewat tanpa duplikat |
-| C2 Job retry | Pengingat gagal terkirim: retry aman, tercatat, tanpa efek ganda |
-| C3 SLA engine | High: balasan pertama 30 menit jam kerja; Normal: 4 jam; hitung lewat jam tutup |
+| Kode            | Kebutuhan                                                                         |
+| --------------- | --------------------------------------------------------------------------------- |
+| C1 Reconnect    | Agent offline lalu online lagi: ambil pesan yang terlewat tanpa duplikat          |
+| C2 Job retry    | Pengingat gagal terkirim: retry aman, tercatat, tanpa efek ganda                  |
+| C3 SLA engine   | High: balasan pertama 30 menit jam kerja; Normal: 4 jam; hitung lewat jam tutup   |
 | C4 Webhook aman | Verifikasi signature, tolak yang salah, event ID berulang tidak diproses dua kali |
 
 ## Yang harus terbukti (kode + automated test)
